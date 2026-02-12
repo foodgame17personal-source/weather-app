@@ -1,0 +1,46 @@
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\Wheater Report.exe
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\Wheater Report.deps.json
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\Wheater Report.runtimeconfig.json
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\Wheater Report.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\Wheater Report.pdb
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\Microsoft.Data.Sqlite.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\SQLitePCLRaw.batteries_v2.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\SQLitePCLRaw.core.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\browser-wasm\nativeassets\net8.0\e_sqlite3.a
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-riscv64\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-riscv64\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\Application\Wheater Report\bin\Debug\net8.0-windows7.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.csproj.AssemblyReference.cache
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater_Report.Form1.resources
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater_Report.Properties.Resources.resources
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.csproj.GenerateResource.cache
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.GeneratedMSBuildEditorConfig.editorconfig
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.AssemblyInfoInputs.cache
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.AssemblyInfo.cs
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.csproj.CoreCompileInputs.cache
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater .6293B6EB.Up2Date
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.dll
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\refint\Wheater Report.dll
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.pdb
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\Wheater Report.genruntimeconfig.cache
+D:\Application\Wheater Report\obj\Debug\net8.0-windows7.0\ref\Wheater Report.dll

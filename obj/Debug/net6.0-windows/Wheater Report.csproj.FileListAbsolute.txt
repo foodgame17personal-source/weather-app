@@ -1,0 +1,51 @@
+C:\Users\USER\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.exe
+C:\Users\USER\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.deps.json
+C:\Users\USER\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.runtimeconfig.json
+C:\Users\USER\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.dll
+C:\Users\USER\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.pdb
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.csproj.AssemblyReference.cache
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater_Report.Form1.resources
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.csproj.GenerateResource.cache
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.AssemblyInfoInputs.cache
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.AssemblyInfo.cs
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.csproj.CoreCompileInputs.cache
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.dll
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\refint\Wheater Report.dll
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.pdb
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.genruntimeconfig.cache
+C:\Users\USER\source\repos\Wheater Report\obj\Debug\net6.0-windows\ref\Wheater Report.dll
+C:\Users\Acer\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.exe
+C:\Users\Acer\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.deps.json
+C:\Users\Acer\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.runtimeconfig.json
+C:\Users\Acer\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.dll
+C:\Users\Acer\source\repos\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.pdb
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater_Report.Form1.resources
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.csproj.GenerateResource.cache
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.AssemblyInfoInputs.cache
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.AssemblyInfo.cs
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.csproj.CoreCompileInputs.cache
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.dll
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\refint\Wheater Report.dll
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.pdb
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.genruntimeconfig.cache
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\ref\Wheater Report.dll
+C:\Users\Acer\source\repos\Wheater Report\obj\Debug\net6.0-windows\Wheater_Report.Properties.Resources.resources
+D:\Application\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.exe
+D:\Application\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.deps.json
+D:\Application\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.runtimeconfig.json
+D:\Application\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.dll
+D:\Application\Wheater Report\bin\Debug\net6.0-windows\Wheater Report.pdb
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater_Report.Form1.resources
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater_Report.Properties.Resources.resources
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.csproj.GenerateResource.cache
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.GeneratedMSBuildEditorConfig.editorconfig
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.AssemblyInfoInputs.cache
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.AssemblyInfo.cs
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.csproj.CoreCompileInputs.cache
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.dll
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\refint\Wheater Report.dll
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.pdb
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\Wheater Report.genruntimeconfig.cache
+D:\Application\Wheater Report\obj\Debug\net6.0-windows\ref\Wheater Report.dll
